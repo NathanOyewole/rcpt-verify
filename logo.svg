@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#08090B"/>
+  <rect x="72" y="72" width="880" height="880" fill="none" stroke="#2A2D33" stroke-width="4"/>
+  <g transform="rotate(-8 512 360)">
+    <rect x="332" y="180" width="360" height="360" fill="none" stroke="#FF3B30" stroke-width="22"/>
+    <rect x="356" y="204" width="312" height="312" fill="none" stroke="#FF3B30" stroke-width="4"/>
+    <text x="512" y="438" text-anchor="middle" font-family="Arial Narrow, Helvetica Neue, Arial, sans-serif" font-size="220" font-weight="900" fill="#FF3B30">R</text>
+  </g>
+  <text x="512" y="672" text-anchor="middle" font-family="Arial Narrow, Helvetica Neue, Arial, sans-serif" font-size="128" font-weight="900" fill="#F2F0E9" letter-spacing="-4">$RCPT</text>
+  <text x="512" y="736" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="30" font-weight="700" fill="#9AA0A6" letter-spacing="8">CHECK THE RECEIPT</text>
+  <line x1="312" y1="784" x2="712" y2="784" stroke="#FF3B30" stroke-width="6"/>
+  <text x="512" y="850" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="24" font-weight="700" fill="#FF3B30" letter-spacing="6">PUBLIC DATA &gt; VIBES</text>
+</svg>

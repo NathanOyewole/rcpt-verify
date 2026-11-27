@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#08090B"/>
+  <rect x="64" y="64" width="896" height="896" fill="none" stroke="#2A2D33" stroke-width="4"/>
+  <g transform="rotate(-8 512 410)">
+    <rect x="286" y="184" width="452" height="452" fill="none" stroke="#FF3B30" stroke-width="24"/>
+    <rect x="316" y="214" width="392" height="392" fill="none" stroke="#FF3B30" stroke-width="5"/>
+    <text x="512" y="500" text-anchor="middle" font-family="Arial Narrow, Helvetica Neue, Arial, sans-serif" font-size="260" font-weight="900" fill="#FF3B30">R</text>
+  </g>
+  <text x="512" y="760" text-anchor="middle" font-family="Arial Narrow, Helvetica Neue, Arial, sans-serif" font-size="150" font-weight="900" fill="#F2F0E9" letter-spacing="-5">$RCPT</text>
+  <line x1="352" y1="820" x2="672" y2="820" stroke="#FF3B30" stroke-width="8"/>
+</svg>

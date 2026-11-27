@@ -25,3 +25,18 @@ The receipt panel is live:
 - `?mint=<address>` opens a direct receipt link.
 
 Nothing here connects a wallet, buys, sells, collects email or submits a transaction.
+
+## Deploy to Vercel
+
+The repo is already configured with `vercel.json`.
+
+1. Go to https://vercel.com/new.
+2. Import `NathanOyewole/rcpt-site`.
+3. Framework preset: **Other**.
+4. Root directory: `.`.
+5. Build command: leave empty.
+6. Output directory: `.` from `vercel.json`.
+7. No environment variables.
+8. Deploy.
+
+No backend, no keys, no serverless functions needed.

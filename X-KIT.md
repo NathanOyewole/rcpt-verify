@@ -10,7 +10,7 @@
 >
 > It’s a receipt.
 >
-> Paste any Solana CA into https://nathanoyewole.github.io/rcpt-verify/ and get a timestamped snapshot:
+> Paste any Solana CA into https://usercpt.vercel.app/ and get a timestamped snapshot:
 >
 > — mint authority
 > — freeze authority
@@ -44,7 +44,7 @@
 >
 > Get a timestamped receipt with authorities, top-10 concentration, creator balance, liquidity, holders and RugCheck score.
 >
-> https://nathanoyewole.github.io/rcpt-verify/
+> https://usercpt.vercel.app/
 
 **4/5**  
 > $RCPT only works if our own launch is clean.

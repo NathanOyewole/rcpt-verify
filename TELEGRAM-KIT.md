@@ -11,7 +11,7 @@
 
 > $RCPT — DON’T TRUST THE CHART. CHECK THE RECEIPT.
 >
-> Verifier: https://nathanoyewole.github.io/rcpt-verify/
+> Verifier: https://usercpt.vercel.app/
 >
 > Paste any Solana CA, get a timestamped receipt: mint/freeze authority, top-10 holders, creator balance, liquidity, total holders and RugCheck score.
 >
@@ -31,7 +31,7 @@
 >
 > The ritual is simple: publish the numbers, post the receipt, check before you ape.
 >
-> Start here: https://nathanoyewole.github.io/rcpt-verify/
+> Start here: https://usercpt.vercel.app/
 >
 > If someone refuses to show the receipt, that refusal is the answer.
 
@@ -41,7 +41,7 @@
 >
 > The whole idea: public data > vibes.
 >
-> Verifier: https://nathanoyewole.github.io/rcpt-verify/
+> Verifier: https://usercpt.vercel.app/
 >
 > CA: <MINT>
 >

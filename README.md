@@ -2,6 +2,9 @@
 
 Static, dependency-free prototype for the $RCPT narrative.
 
+**Primary site:** https://usercpt.vercel.app/  
+**Backup Pages mirror:** https://nathanoyewole.github.io/rcpt-verify/
+
 Files:
 
 - `index.html` — clickable single-page concept

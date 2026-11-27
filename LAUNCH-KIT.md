@@ -18,7 +18,7 @@ Everything needed to launch, except the wallet actions you must do yourself.
 
 ## Pump.fun description — final
 
-> Don’t trust the chart. Check the receipt. $RCPT is the public verifier meme: paste any Solana CA and get a timestamped receipt with mint/freeze authority, top-10 holders, creator balance, liquidity and risk score. Public data > vibes. No promises, no shills, just receipts. https://usercpt.vercel.app/
+> Don’t trust the chart. Check the receipt. $RCPT is the public verifier meme: paste any Solana CA and get a timestamped receipt with mint/freeze authority, top-10 holders, creator balance, liquidity and risk score. Creator rewards set to holders. Public data > vibes. No promises, no shills, just receipts. https://usercpt.vercel.app/
 
 ## Launch order
 
@@ -37,11 +37,13 @@ Everything needed to launch, except the wallet actions you must do yourself.
    - disclose supply
    - disclose LP status
    - disclose team allocation, ideally 0% or fully public
-6. Launch. Do not buy from this machine or ask me to buy.
-7. Copy the mint address.
-8. Run the verifier on the mint: `https://usercpt.vercel.app/?mint=<YOUR_MINT>`
-9. Send me the mint address so I can set `RCPT_MINT` and make the site stamp say `OFFICIAL`.
-10. Post the receipt link, not just the chart.
+   - **enable Pump.fun Holder Rewards** so creator fees go to holders instead of the dev wallet
+6. If Holder Rewards is unavailable in the launch UI, publish the exact creator-reward wallet and post a receipt for every claim. Never promise a private “share” off-platform.
+7. Launch. Do not buy from this machine or ask me to buy.
+8. Copy the mint address.
+9. Run the verifier on the mint: `https://usercpt.vercel.app/?mint=<YOUR_MINT>`
+10. Send me the mint address so I can set `RCPT_MINT` and make the site stamp say `OFFICIAL`.
+11. Post the receipt link, not just the chart.
 
 ## Hard rules
 
